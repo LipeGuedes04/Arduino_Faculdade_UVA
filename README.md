@@ -1,6 +1,6 @@
 # Comunicação Serial entre Dois Arduinos (Transmissor e Receptor)
 
-> **Trabalho Acadêmico:** Projeto desenvolvido para a disciplina de **[Nome da Disciplina]** do curso de **[Nome do Curso]** na **Universidade Veiga de Almeida (UVA)**.
+> **Trabalho Acadêmico:** Projeto desenvolvido no curso de Engenharia da Computação na **Universidade Veiga de Almeida (UVA)**.
 
 ## Sobre o Projeto
 
