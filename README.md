@@ -8,9 +8,9 @@ Este projeto demonstra a comunicação serial assíncrona (**UART** via pinos `T
 
 O sistema funciona na arquitetura transmissor-receptor: ao pressionar um botão conectado ao primeiro Arduino, um sinal digital é enviado via porta Serial para o segundo Arduino, que interpreta o dado e aciona simultaneamente dois LEDs (vermelho e amarelo).
 
-## Circuito
+#er# Circuito
 
-![Diagrama do Circuito no Tinkercad](circuito.png)
+<img width="1452" height="707" alt="image" src="https://github.com/user-attachments/assets/db6ccd5a-6a84-4446-af94-6dcdb496be0e" />
 
 ## Componentes Utilizados
 
